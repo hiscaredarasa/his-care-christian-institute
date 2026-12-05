@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>His Care Christian Institute</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE formal and elegant: an established, exclusive Christian school
+   IDEA the school crest and a printed prospectus: maroon covers, white pages, fine gold rules
+   PICTURE the real campus photo, full bleed, with the crest and name set over a maroon veil
+   COLOUR white ground, maroon #7d0a0a dominant, deep maroon #4a0707 support, antique gold #b8975a hairlines
+   TYPE Marcellus (close to the crest's flared capitals) + Source Sans 3
+   LAYOUT laptop: photo hero with name in the left third; phone: crest, name, photo, buttons stacked */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#140808);--ink:light-dark(#1d1414,#f3eaea);--soft:light-dark(#5e4f4f,#c4b2b2);--m:light-dark(#7d0a0a,#d9504d);--md:#4a0707;--gold:#b8975a;--tint:light-dark(#f8f3f3,#1f0e0e);--line:light-dark(#e8dcdc,#3a1f1f);--card:light-dark(#ffffff,#1a0b0b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.1;letter-spacing:-.01em;text-wrap:balance;margin:0 0 .5em}
+h1{font-size:clamp(36px,5.2vw,62px)}
+h2{font-size:clamp(30px,3.6vw,44px);color:var(--m)}
+h3{font-size:22px}
+p{margin:0 0 1em;max-width:68ch}
+a{color:var(--m)}
+img{max-width:100%;display:block}
+.band{padding-block:clamp(48px,7vw,104px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.rule{width:72px;height:2px;background:var(--gold);margin:0 0 20px}
+.lead{font-size:19px;color:var(--soft)}
+.nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:8px max(5vw,16px)}
+.nav .in{display:flex;align-items:center;gap:12px 20px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);margin-right:auto}
+.brand img{width:40px;height:auto}
+.brand b{font:400 18px/1.15 Marcellus,serif;display:block}
+.brand small{font-size:13px;color:var(--soft);letter-spacing:.03em}
+.links{display:flex;gap:2px;flex-wrap:wrap;align-items:center}
+.links a{color:var(--ink);text-decoration:none;padding:10px 10px;border-radius:6px;font-weight:600;font-size:15px}
+.links a:hover{color:var(--m)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:4px;font:700 16px "Source Sans 3",sans-serif;text-decoration:none;border:1.5px solid currentColor;cursor:pointer;background:transparent;color:var(--m)}
+.btn.p{background:var(--m);border-color:var(--m);color:#fff}
+.btn.w{background:#fff;border-color:#fff;color:#7d0a0a}
+.btn.o{color:#fff}
+.links .btn{min-height:42px;padding:0 18px;color:#fff;margin-left:6px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.hero{position:relative;min-height:min(86svh,760px);display:grid;align-items:end;color:#fff;background:#4a0707}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 40%}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(60,4,4,.94) 0%,rgba(74,7,7,.82) 38%,rgba(74,7,7,.15) 72%,rgba(0,0,0,0) 100%),linear-gradient(0deg,rgba(40,3,3,.55),transparent 40%)}
+.hero .in{position:relative;z-index:2;width:100%}
+.hbox{max-width:600px}
+.crest{width:92px;background:#fff;border-radius:6px;padding:8px;margin-bottom:22px}
+.hero h1{color:#fff;font-size:clamp(32px,4.6vw,56px);letter-spacing:.01em}
+.hero h1 .sub{display:block;font-size:.5em;letter-spacing:.04em;margin-top:10px;color:#f1dcdc}
+.hero .lead{color:#f3e3e3}
+.ph{font:400 20px/1.4 Marcellus,serif;border-left:2px solid var(--gold);padding-left:16px;margin:0 0 26px;color:#fff}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.open{display:inline-block;background:var(--gold);color:#2a0505;font-weight:700;padding:6px 14px;border-radius:3px;margin-bottom:18px;font-size:15px}
+.strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--md);color:#fff;border-top:2px solid var(--gold)}
+.strip div{padding:22px max(2vw,16px);border-right:1px solid rgba(255,255,255,.14)}
+.strip b{display:block;font:400 clamp(20px,2.2vw,26px)/1.2 Marcellus,serif}
+.strip span{font-size:15px;color:#ead6d6}
+.two{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(32px,5vw,72px);align-items:start}
+.founders{margin:0}
+.founders img{width:100%;aspect-ratio:6/7;object-fit:cover;object-position:50% 15%;border-radius:4px;border:1px solid var(--line)}
+.founders figcaption{padding-top:12px;font-size:15px;color:var(--soft)}
+.founders figcaption b{display:block;color:var(--ink);font:400 19px Marcellus,serif}
+.pv{background:var(--tint)}
+.quote{text-align:center;padding-bottom:clamp(28px,4vw,48px);border-bottom:1px solid var(--line);margin-bottom:clamp(28px,4vw,48px)}
+.quote q{display:block;font:400 clamp(26px,3.4vw,40px)/1.25 Marcellus,serif;color:var(--m);max-width:30ch;margin:8px auto 0;text-wrap:balance}
+.quote small{font-weight:700;color:var(--soft);font-size:15px}
+.pvg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+.card{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--m);border-radius:4px;padding:26px}
+.card ol,.card ul{margin:0;padding-left:22px}
+.card li{margin-bottom:10px}
+.card li ul{margin-top:8px}
+.card li ul li{margin-bottom:4px}
+.progs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:28px}
+.prog{border:1px solid var(--line);border-radius:4px;padding:24px;background:var(--card);display:flex;flex-direction:column}
+.prog .lv{font:700 14px "Source Sans 3",sans-serif;color:var(--m);white-space:nowrap}
+.prog p{font-size:16px;color:var(--soft);margin:0 0 14px}
+.prog .rec{margin-top:auto;font-size:14px;border-top:1px solid var(--line);padding-top:12px;color:var(--soft)}
+.fees{background:var(--md);color:#fff}
+.fees h2{color:#fff}
+.fees .lead{color:#ead6d6}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:28px 0 22px}
+.tab{min-height:44px;padding:0 16px;border-radius:4px;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;font:600 15px "Source Sans 3",sans-serif;cursor:pointer}
+.tab[aria-selected=true]{background:#fff;color:#7d0a0a;border-color:#fff}
+.fgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.sheet{background:#fff;color:#1d1414;border-radius:4px;padding:26px}
+.sheet h3{color:#7d0a0a}
+.sheet table{width:100%;border-collapse:collapse;font-size:16px}
+.sheet td{padding:9px 0;border-bottom:1px solid #eadede;vertical-align:top}
+.sheet td:last-child{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;padding-left:12px}
+.sheet tr.sub td{color:#9b1c1c}
+.sheet tr.tot td{font-weight:700;border-bottom:0;border-top:2px solid #7d0a0a;font-size:18px}
+.sheet small{color:#6b5a5a;font-size:14px;font-weight:400}
+.extras{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:24px}
+.extras>div{border:1px solid rgba(255,255,255,.25);border-radius:4px;padding:22px}
+.extras h3{font-size:20px;color:#fff}
+.extras ul{margin:0;padding-left:20px;color:#f1e2e2}
+.extras p{color:#f1e2e2;margin:0 0 8px}
+.big{font:400 30px Marcellus,serif;color:var(--gold)!important}
+.steps{list-style:none;padding:0;margin:0;counter-reset:s;display:grid;gap:18px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:48px minmax(0,1fr);gap:16px}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:48px;height:48px;border-radius:50%;border:1.5px solid var(--m);color:var(--m);font:400 20px Marcellus,serif}
+.steps h3{margin:4px 0 2px;font-size:20px}
+.steps p{margin:0;color:var(--soft)}
+.news{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.news article{border-top:3px solid var(--m);background:var(--tint);padding:22px;border-radius:0 0 4px 4px}
+.news .d{font-weight:700;color:var(--m);font-size:15px}
+.news h3{font-size:20px;margin:8px 0}
+.news p{font-size:16px;margin:0;color:var(--soft)}
+.posters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-bottom:28px}
+.posters figure{margin:0;background:var(--tint);border:1px solid var(--line);border-radius:4px;overflow:hidden;display:flex;flex-direction:column}
+.posters img{width:100%;height:auto}
+.posters figcaption{padding:16px 20px}
+.posters figcaption b{display:block;font:400 21px/1.2 Marcellus,serif;color:var(--m);margin-bottom:4px}
+.posters figcaption span{font-size:16px;color:var(--soft)}
+@media(max-width:700px){.posters{grid-template-columns:minmax(0,1fr)}}
+.vid{background:var(--md);color:#fff}
+.vid h2{color:#fff}
+.vid .lead{color:#ead6d6}
+.vgrid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.play{position:relative;display:block;border-radius:4px;overflow:hidden;border:2px solid var(--gold);aspect-ratio:16/9;background:#2a0505}
+.play img{width:100%;height:100%;object-fit:cover;opacity:.7}
+.play span{position:absolute;inset:0;display:grid;place-items:center}
+.play i{width:84px;height:84px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+.play i::after{content:"";border-left:26px solid #7d0a0a;border-top:16px solid transparent;border-bottom:16px solid transparent;margin-left:6px}
+.play:hover i{transform:scale(1.06)}
+@media(max-width:760px){.vgrid{grid-template-columns:minmax(0,1fr)}}
+.uni{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:28px}
+.uday{border:1px solid var(--line);border-top:3px solid var(--m);border-radius:4px;padding:22px;background:var(--card)}
+.uday .dd{font:400 26px Marcellus,serif;color:var(--m);white-space:nowrap}
+.uday h3{font-size:20px;margin:6px 0 8px}
+.uday p{font-size:16px;color:var(--soft);margin:0}
+.uday img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:3px;margin-bottom:14px;background:#fff;border:1px solid var(--line)}
+.utabs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 18px}
+.tab2{min-height:44px;padding:0 16px;border-radius:4px;border:1px solid var(--m);background:transparent;color:var(--m);font:600 15px "Source Sans 3",sans-serif;cursor:pointer}
+.tab2[aria-selected=true]{background:var(--m);color:#fff}
+.ugal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.ugal[hidden]{display:none}
+.ugal figure{margin:0;border:1px solid var(--line);border-radius:4px;overflow:hidden;background:#fff}
+.ugal img{width:100%;height:auto}
+.ugal figcaption{padding:12px 16px;font-weight:600;background:var(--card);color:var(--ink);border-top:1px solid var(--line)}
+@media(max-width:760px){.ugal{grid-template-columns:minmax(0,1fr)}}
+.unote{margin-top:20px;padding:14px 18px;background:var(--tint);border-left:3px solid var(--gold);border-radius:4px}
+@media(max-width:760px){.uni{grid-template-columns:minmax(0,1fr)}}
+.gal{background:var(--tint)}
+.ghead{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}
+.gb{display:flex;gap:8px}
+.gb button{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--m);background:var(--card);color:var(--m);font-size:20px;cursor:pointer}
+.track{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 0 14px;margin-top:22px}
+.track figure{flex:0 0 min(84%,520px);margin:0;scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-radius:4px;overflow:hidden}
+.track img{width:100%;height:320px;object-fit:cover}
+.track figcaption{padding:12px 16px;font-weight:600}
+dl{margin:0;display:grid;gap:16px}
+dt{font-weight:700;font-size:14px;color:var(--m)}
+dd{margin:0;font-size:18px;overflow-wrap:anywhere}
+form{display:grid;gap:14px}
+label{font-weight:600;font-size:15px;display:grid;gap:6px}
+input,select,textarea{font:16px "Source Sans 3",sans-serif;padding:12px 14px;border:1.5px solid var(--line);border-radius:4px;background:var(--bg);color:var(--ink);width:100%}
+textarea{min-height:110px;resize:vertical}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.out{display:none;background:var(--tint);border-left:3px solid var(--m);padding:14px 16px;border-radius:4px}
+.out.on{display:block}
+.out pre{white-space:pre-wrap;font:15px/1.5 "Source Sans 3",sans-serif;margin:8px 0 12px}
+footer{background:#2a0505;color:#e6d3d3;padding:40px max(5vw,16px);font-size:15px;border-top:2px solid var(--gold)}
+footer .in{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:20px 32px;align-items:center}
+footer img{width:56px;background:#fff;border-radius:4px;padding:4px}
+footer a{color:#fff}
+@media(max-width:1000px){.links{width:100%;overflow-x:auto;flex-wrap:nowrap}.links a{flex:none}.progs,.news{grid-template-columns:repeat(2,minmax(0,1fr))}.extras{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.two,.pvg,.fgrid{grid-template-columns:minmax(0,1fr)}.strip{grid-template-columns:repeat(2,minmax(0,1fr))}.strip div{border-bottom:1px solid rgba(255,255,255,.14)}.hero::before{background:linear-gradient(0deg,rgba(60,4,4,.96) 0%,rgba(74,7,7,.85) 55%,rgba(74,7,7,.25) 100%)}footer .in{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.progs,.news,.row{grid-template-columns:minmax(0,1fr)}.brand b{font-size:15px}.brand small{font-size:12px}.track img{height:230px}.hero{min-height:0;padding-top:200px}.crest{width:72px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="in">
+    <a class="brand" href="#home"><img src="img/logo-sm.png" alt="His Care crest"><span><b>HIS CARE CHRISTIAN INSTITUTE</b><small>DARASA, TANAUAN, BATANGAS, INC.</small></span></a>
+    <nav class="links" aria-label="Main">
+      <a href="#about">About</a><a href="#pvmgo">Vision &amp; mission</a><a href="#academics">Academics</a><a href="#fees">Fees</a><a href="#admissions">Admissions</a><a href="#update">Principal’s update</a><a href="#uniform">Uniform</a><a href="#news">News</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a><a class="btn p" href="https://forms.gle/tZyZ7g7ZTECPtzYP8">📝 Register here</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero band" id="home">
+  <img src="img/campus.jpg" alt="The His Care Christian Institute campus with maroon-roofed buildings and students walking along the pathway">
+  <div class="in">
+    <div class="hbox">
+      <img class="crest" src="img/logo.png" alt="His Care Christian Institute crest with a rising phoenix and the motto Soli Deo Gloria">
+      <span class="open">Now accepting enrollees for S.Y. 2027–2028</span>
+      <h1>HIS CARE CHRISTIAN INSTITUTE,<span class="sub">DARASA, TANAUAN, BATANGAS, INC.</span></h1>
+      <p class="ph">Live with Purpose. Stand Unshaken.</p>
+      <p class="lead">A DepEd-recognized Christian school offering quality basic education from Nursery to Grade 12, in Darasa, Tanauan City since 2006.</p>
+      <div class="cta"><a class="btn w" href="https://forms.gle/tZyZ7g7ZTECPtzYP8">📝 Register here</a><a class="btn o" href="#fees">See school fees</a></div>
+    </div>
+  </div>
+</section>
+
+<div class="strip" aria-label="At a glance">
+  <div><b>Nursery to Grade 12</b><span>Pre-school, Elementary, Junior and Senior High</span></div>
+  <div><b>E-GASTPE 4/4</b><span>Fully compliant, DepEd Tanauan City monitoring</span></div>
+  <div><b>Senior High free</b><span>Grades 11 and 12 via the DepEd-PEAC voucher</span></div>
+  <div><b>Soli Deo Gloria</b><span>To God alone be the glory</span></div>
+</div>
+
+<section class="band" id="about">
+  <div class="in two">
+    <div>
+      <div class="rule"></div>
+      <h2>Our story</h2>
+      <p class="lead">His Care means God’s care. It began with a simple wish: that children whose parents could not afford high private school tuition would still receive a quality Christian education.</p>
+      <p>Leila D. Paragoso and Clemente T. Paragoso founded His Care Christian Institute in 2006 at Blk 2 Lot 53, Ramonita Homes, Darasa, Tanauan City, Batangas. They started with a Preschool class for children aged 3 to 5. In the first year, 30 students came, taught in three sessions.</p>
+      <p>By the grace of God, hard work and passion, the school expanded after only three years. Today HIS CARE CHRISTIAN INSTITUTE, DARASA, TANAUAN, BATANGAS, INC. is a fully accredited, non-sectarian, co-educational school at 1165 Darasa, Tanauan City, offering Nursery, Kindergarten, Elementary, Junior High and Senior High School under the K to 12 Curriculum.</p>
+    </div>
+    <figure class="founders">
+      <img src="img/founders.jpg" alt="Founders Ma'am Leila Paragoso and Sir Clemente Paragoso">
+      <figcaption><b>Ma’am Leila D. Paragoso and Sir Clemente T. Paragoso</b>Founders of His Care Christian Institute</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="band pv" id="pvmgo">
+  <div class="in">
+    <div class="quote"><small>Our philosophy</small><q>Nothing else matters more than knowing God’s purpose for your life.</q></div>
+    <div class="pvg">
+      <div class="card"><h3>Vision</h3><p>As a Christian Educational Institution, we envision ourselves to build and produce a community of intellectuals, through quality educators who will bring into play the uplifting of the Christian core values in the classroom’s daily activities. We are committed in transforming students in becoming lifelong learners, in fulfillment of a God-given purpose.</p></div>
+      <div class="card"><h3>Mission</h3><p>His Care Christian Institute (HCCI) is dedicated in providing quality basic education where:</p><ol>
+        <li>Biblical memory verses are injected and incorporated as guide in training up the students.</li>
+        <li>The administration, teachers and staff are committed in enhancing the unique learning styles of our students in a discovering, challenging and transforming environment in order to become an exceptional member of our diverse global community that will lead them to their God-given purpose.</li>
+        <li>Together we produce students with excellent academic abilities and strong Christian values, ready to serve the Home, the School and the Community.</li></ol></div>
+      <div class="card"><h3>Goals</h3><ol>
+        <li>To provide a holistic and Christ-centered educational program that develops learners’ 21st century competencies in alignment with the Department of Education K to 12 Curriculum, focusing on lifelong learning, values formation, and global competitiveness.</li>
+        <li>To deliver quality instruction through competent, values-oriented, and innovative Christian educators who apply learner-centered and inclusive pedagogies consistent with national education standards and global best practices.</li>
+        <li>To establish a technology-integrated learning environment that supports diverse learners’ needs, promotes digital literacy, and enhances teaching and learning processes in accordance with 21st century education demands.</li>
+        <li>To strengthen stakeholder engagement and collaborative partnerships with families, alumni, and the wider community in support of national development goals and shared responsibility for learner success.</li></ol></div>
+      <div class="card"><h3>Objectives</h3><ol>
+        <li>To develop learners who demonstrate mastery of K to 12 core competencies, including:<ul><li>Information, media, and technology skills</li><li>Learning and innovation skills</li><li>Communication and collaboration skills</li><li>Life and career skills grounded in Christian values and responsive to national and global development goals</li></ul></li>
+        <li>To ensure that all teachers and school leaders demonstrate professional competence in delivering, assessing, and continuously improving instruction aligned with:<ul><li>K to 12 standards</li><li>21st century skills framework</li><li>Ethical and Christ-centered teaching principles</li></ul></li>
+        <li>To implement technology-enhanced and flexible learning modalities, including blended learning approaches, to improve access, engagement, and learning outcomes.</li>
+        <li>To actively engage stakeholders in building a responsive learning community through sustained communication, volunteerism, and partnerships that contribute to both school improvement and community/national development.</li></ol></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="academics">
+  <div class="in">
+    <div class="rule"></div>
+    <h2>Program offerings</h2>
+    <p class="lead">Four levels under the DepEd K to 12 Curriculum, each with daily Bible verses and Christian values at its heart.</p>
+    <div class="progs">
+      <div class="prog"><span class="lv">Nursery, Kinder 1 &amp; 2</span><h3>Pre-School Education</h3><p>A gentle, joyful start: early reading and numbers, songs, prayer and good habits.</p><div class="rec">Government Recognition K-008, S. 2012</div></div>
+      <div class="prog"><span class="lv">Grades 1 to 6</span><h3>Elementary</h3><p>Strong foundations in literacy, numeracy, science and values formation.</p><div class="rec">Gov. Recognition No. E-037, S. 2023</div></div>
+      <div class="prog"><span class="lv">Grades 7 to 10</span><h3>Junior High School</h3><p>Deeper learning, 21st century skills and leadership grounded in Christian character.</p><div class="rec">Government Recognition (R-IVA) No. S-123, S. 2017</div></div>
+      <div class="prog"><span class="lv">Grades 11 &amp; 12</span><h3>Senior High School</h3><p>Academic Track, preparing students for college and their God-given purpose.</p><div class="rec">Government Permit No. SHS-009, s. 2024</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="band fees" id="fees">
+  <div class="in">
+    <h2>School fees, S.Y. 2027–2028</h2>
+    <p class="lead">Choose a level to see the fee breakdown and the ways to pay.</p>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="fgrid">
+      <div class="sheet"><h3 id="fT"></h3><table><tbody id="fBreak"></tbody></table></div>
+      <div class="sheet"><h3>Payment scheme</h3><table><tbody id="fPay"></tbody></table><small id="fNote"></small></div>
+    </div>
+    <div class="extras">
+      <div><h3>Discounts</h3><ul>
+        <li>Less 15% for full payment until January 29, 2027 (Pre-school to Junior High)</li>
+        <li>Less 10% for full payment from February 1, 2027 until the first day of classes</li>
+        <li>Sibling discount: less ₱1,000 on the 2nd child, ₱500 on the 3rd, ₱500 on the 4th</li></ul></div>
+      <div><h3>Grades 11 and 12 free</h3><p>Free via the DepEd-PEAC voucher for:</p><ul><li>Public school graduates with SHS voucher (S.Y. 2026–2027)</li><li>ALS graduates</li><li>Learners with an OVAP certificate</li></ul></div>
+      <div><h3>Summer Class 2027</h3><p class="big">₱2,000 only</p><p>May 3 to 28, 2027. Open for Preschool and Elementary learners.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="admissions">
+  <div class="in two">
+    <div>
+      <div class="rule"></div>
+      <h2>Admissions</h2>
+      <p class="lead">Now accepting enrollees for S.Y. 2027–2028. Slots for Grade 7 ESC grantees are limited.</p>
+      <ol class="steps">
+        <li><div><h3>Register online</h3><p>Fill in the online registration form: <a href="https://forms.gle/tZyZ7g7ZTECPtzYP8">forms.gle/tZyZ7g7ZTECPtzYP8</a>. You can also visit the school office, Monday to Friday, 6:30 AM to 3:00 PM.</p></div></li>
+        <li><div><h3>Submit the requirements</h3><p>Bring the documents listed here to the registrar.</p></div></li>
+        <li><div><h3>Choose how to pay</h3><p>Pay in full for a discount, or start with a ₱2,500 down payment and monthly installments.</p></div></li>
+      </ol>
+    </div>
+    <div class="card">
+      <h3>Requirements for new and transferee students</h3>
+      <ul><li>PSA Birth Certificate (photocopy)</li><li>Report card (Form 138)</li><li>Form 137 (school to school)</li><li>ESC Certificate, if an ESC grantee</li></ul>
+      <a class="btn p" href="https://forms.gle/tZyZ7g7ZTECPtzYP8" style="margin-top:12px">📝 Register here</a> <a class="btn" href="#contact" style="margin-top:12px">Inquire</a>
+    </div>
+  </div>
+</section>
+
+<section class="band vid" id="update">
+  <div class="in vgrid">
+    <a class="play" href="https://drive.google.com/file/d/1gcJMwUeGnCZquJCYTYFeCwiv7tHbmWXw/view" aria-label="Watch the Principal's School Update video">
+      <img src="img/campus.jpg" alt=""><span><i></i></span>
+    </a>
+    <div>
+      <div class="rule"></div>
+      <h2>Principal’s School Update</h2>
+      <p class="lead">Watch our principal’s message with the latest enrolment updates for S.Y. 2027–2028.</p>
+      <a class="btn w" href="https://drive.google.com/file/d/1gcJMwUeGnCZquJCYTYFeCwiv7tHbmWXw/view">Watch the video</a>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="uniform" style="padding-top:0">
+  <div class="in">
+    <div class="rule"></div>
+    <h2>School uniform</h2>
+    <p class="lead">Ito po ang mga araw na dapat isuot ang bawat uniform.</p>
+    <div class="uni">
+      <div class="uday"><img src="img/u-a-girl-n6.jpg" alt="Student wearing the Type A uniform with checkered skirt and black knee socks" loading="lazy"><span class="dd">Mon – Wed</span><h3>Type A uniform</h3><p>3 days. The fabric is bought at the school office, and parents have the uniform sewn outside. (Tela po ang binibili sa office; kayo po ang magpapatahi sa labas.)</p></div>
+      <div class="uday"><img src="img/u-typeb.jpg" alt="Type B uniform: maroon and white polo shirt with the His Care crest, front and back" loading="lazy"><span class="dd">Thursday</span><h3>Type B uniform</h3><p>1 day. Maroon and white polo shirt, worn with maong (denim) pants. Ready-made, to be sold at the office once available.</p></div>
+      <div class="uday"><img src="img/u-pe.jpg" alt="PE uniform: maroon shirt with crest and navy jogging pants with HIS CARE printed on the leg" loading="lazy" style="object-position:50% 40%"><span class="dd">Friday</span><h3>PE uniform</h3><p>1 day. Maroon PE shirt with the crest and navy jogging pants. Ready-made.</p></div>
+    </div>
+    <p class="unote"><b>Note:</b> The PE uniform and Type B are ready-made. Please wait for the final announcement regarding these.</p>
+    <h3 style="margin-top:36px">Type A uniform guide by grade level</h3>
+    <p style="color:var(--soft)">Ipakita po ito sa mananahi. Nakasulat sa bawat larawan ang tamang sukat at detalye.</p>
+    <div class="utabs" role="tablist" id="uTabs">
+      <button class="tab2" role="tab" aria-selected="true" data-u="n6">Nursery to Grade 6</button>
+      <button class="tab2" role="tab" aria-selected="false" data-u="jhs">Grades 7 to 10</button>
+      <button class="tab2" role="tab" aria-selected="false" data-u="shs">Grades 11 and 12</button>
+    </div>
+    <div class="ugal" data-g="n6">
+      <figure><img src="img/u-a-blouse-n6.jpg" alt="Blouse guide for Nursery to Grade 6: white lacoste with checkered necktie and sleeve trim" loading="lazy"><figcaption>Girls: blouse (white lacoste and checkered fabric)</figcaption></figure>
+      <figure><img src="img/u-a-skirt-n6.jpg" alt="Skirt guide for Nursery to Grade 6: checkered pleated skirt above the knee" loading="lazy"><figcaption>Girls: checkered skirt, above the knee</figcaption></figure>
+      <figure><img src="img/u-a-polo-n6.jpg" alt="Polo guide for Nursery to Grade 6: white with gray sleeve trim and gray checkered necktie, tucked in with belt" loading="lazy"><figcaption>Boys: polo (white lacoste, gray and checkered fabric), tucked in with belt</figcaption></figure>
+      <figure><img src="img/u-a-pants-n6.jpg" alt="Pants guide for Nursery to Grade 6: gray pants" loading="lazy"><figcaption>Boys: gray pants</figcaption></figure>
+    </div>
+    <div class="ugal" data-g="jhs" hidden>
+      <figure><img src="img/u-a-girl-jhs.jpg" alt="Junior High girls uniform guide: red vest with patch over white short-sleeve blouse and black necktie" loading="lazy"><figcaption>Girls: red vest over white short-sleeve blouse, black necktie</figcaption></figure>
+      <figure><img src="img/u-a-skirt-jhs.jpg" alt="Junior High girls skirt guide: black box-pleated skirt below the knee, black shoes, white ankle socks" loading="lazy"><figcaption>Girls: black box-pleated skirt below the knee, black shoes, white ankle socks</figcaption></figure>
+      <figure><img src="img/u-a-boy-jhs.jpg" alt="Junior High boys uniform guide: white barong-type polo with red lining and black pants" loading="lazy"><figcaption>Boys: white barong-type polo with red lining, black pants</figcaption></figure>
+    </div>
+    <div class="ugal" data-g="shs" hidden>
+      <figure><img src="img/u-a-shs-women.jpg" alt="Senior High women uniform guide: maroon blazer with gold piping over white blouse and black necktie" loading="lazy"><figcaption>Women: maroon blazer with gold piping, white blouse, black necktie</figcaption></figure>
+      <figure><img src="img/u-a-shs-women-lower.jpg" alt="Senior High women lower uniform: round pleated black skirt one inch above the knee, black shoes, black knee socks" loading="lazy"><figcaption>Women: black pleated skirt 1 inch above the knee, black shoes, black knee socks (slacks optional)</figcaption></figure>
+      <figure><img src="img/u-a-shs-men.jpg" alt="Senior High men uniform guide: maroon blazer with gold piping over white polo and black necktie" loading="lazy"><figcaption>Men: maroon blazer with gold piping, white polo, black necktie</figcaption></figure>
+      <figure><img src="img/u-a-shs-men-lower.jpg" alt="Senior High men lower uniform: black slacks, black shoes, black ankle socks" loading="lazy"><figcaption>Men: black slacks, black shoes, black ankle socks</figcaption></figure>
+    </div>
+    <p style="margin-top:16px">All original photos: <a href="https://drive.google.com/drive/folders/16lfJMZ12XaZoHTw3jsiR2SGjYc92WC31?usp=sharing">uniform folder on Google Drive</a>.</p>
+  </div>
+</section>
+
+<section class="band" id="news">
+  <div class="in">
+    <div class="rule"></div>
+    <h2>News and announcements</h2>
+    <div class="posters">
+      <figure><img src="img/p-shs.jpg" alt="Poster: His Care Christian Institute Darasa is now officially DepEd-recognized for Senior High School, free via DepEd-PEAC voucher" loading="lazy"><figcaption><b>Now DepEd-recognized for Senior High School</b><span>Free via the DepEd-PEAC voucher. Enrol now for S.Y. 2027–2028, limited slots only.</span></figcaption></figure>
+      <figure><img src="img/p-egastpe.jpg" alt="Poster: E-GASTPE compliance monitoring by DepEd Tanauan City, 4 out of 4 fully compliant, overall rating 4" loading="lazy"><figcaption><b>A milestone of excellence: E-GASTPE 4/4</b><span>Fully compliant in DepEd Tanauan City's E-GASTPE compliance monitoring, with an overall rating of 4.</span></figcaption></figure>
+      <figure><img src="img/p-esc.jpg" alt="Poster: Good news incoming Grade 7, ESC grant increases to 12,000 pesos effective school year 2027-2028" loading="lazy"><figcaption><b>Incoming Grade 7: ESC grant increases to ₱12,000</b><span>Effective S.Y. 2027–2028 for qualified incoming Grade 7 ESC grantees. Limited slots only.</span></figcaption></figure>
+      <figure><img src="img/p-enrol.jpg" alt="Poster: Enrollment for SY 2027-2028 is now open, 1,000 peso sibling discount, as low as 2,500 down payment, books included, early bird discount" loading="lazy"><figcaption><b>Enrolment for S.Y. 2027–2028 is open</b><span>₱1,000 sibling discount, as low as ₱2,500 down payment with books included, and early bird discounts for full payment.</span></figcaption></figure>
+    </div>
+    <div class="news">
+      <article><span class="d">Enrolment</span><h3>Now accepting enrollees for S.Y. 2027–2028</h3><p>New students and transferees are welcome from Nursery to Grade 12.</p></article>
+      <article><span class="d">Until January 29, 2027</span><h3>15% off for full payment</h3><p>Pre-school to Junior High. 10% off from February 1 until the first day of classes.</p></article>
+      <article><span class="d">May 3 to 28, 2027</span><h3>Summer Class 2027</h3><p>For Preschool and Elementary learners, ₱2,000 only.</p></article>
+      <article><span class="d">Senior High</span><h3>Grades 11 and 12 free</h3><p>Strengthened SHS compliant, free via the DepEd-PEAC voucher for qualified learners.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="band gal" id="gallery">
+  <div class="in">
+    <div class="ghead"><h2 style="margin:0">Campus gallery</h2><div class="gb"><button id="prev" aria-label="Previous photo">&#8592;</button><button id="next" aria-label="Next photo">&#8594;</button></div></div>
+    <div class="track" id="track" tabindex="0" aria-label="Photo gallery">
+      <figure><img src="img/campus.jpg" alt="Campus pathway between school buildings" loading="lazy"><figcaption>The campus walkway</figcaption></figure>
+      <figure><img src="img/building.jpg" alt="Two-storey maroon and white school building" loading="lazy"><figcaption>Our school building</figcaption></figure>
+      <figure><img src="img/founders.jpg" alt="The founders, Ma'am Leila and Sir Clemente Paragoso" loading="lazy" style="object-position:50% 15%"><figcaption>Our founders</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="contact">
+  <div class="in two">
+    <div>
+      <div class="rule"></div>
+      <h2>Visit or contact us</h2>
+      <dl>
+        <dt>Address</dt><dd>1165 Darasa, Tanauan City, Batangas</dd>
+        <dt>Mobile</dt><dd><a href="tel:09755538150">0975 553 8150</a></dd>
+        <dt>Email</dt><dd><a href="mailto:hiscaredarasa@gmail.com">hiscaredarasa@gmail.com</a></dd>
+        <dt>Facebook</dt><dd><a href="https://www.facebook.com/hiscarechristianinstitutedarasa">facebook.com/hiscarechristianinstitutedarasa</a></dd>
+        <dt>Office hours</dt><dd>Monday to Friday, 6:30 AM to 3:00 PM</dd>
+      </dl>
+      <p style="margin-top:20px"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=1165+Darasa+Tanauan+City+Batangas">Open in Google Maps</a></p>
+    </div>
+    <div class="card">
+      <h3>Write an inquiry</h3>
+      <p style="color:var(--soft);font-size:16px">Fill this in, then copy it and send it to us on Facebook Messenger or by email.</p>
+      <form id="form">
+        <div class="row">
+          <label for="fName">Parent’s name<input id="fName" required autocomplete="name"></label>
+          <label for="fPhone">Mobile number<input id="fPhone" type="tel" autocomplete="tel"></label>
+        </div>
+        <label for="fLevel">Grade level<select id="fLevel"><option>Nursery</option><option>Kinder 1</option><option>Kinder 2</option><option>Grades 1 to 3</option><option>Grades 4 to 6</option><option>Grade 7</option><option>Grades 8 to 10</option><option>Grades 11 to 12</option></select></label>
+        <label for="fMsg">Message<textarea id="fMsg" placeholder="Questions about slots, fees or a campus visit"></textarea></label>
+        <button class="btn p" type="submit">Prepare my message</button>
+        <div class="out" id="out" role="status"><b>Your message is ready.</b><pre id="msg"></pre><button class="btn" type="button" id="copy">Copy message</button> <a class="btn" href="https://www.facebook.com/hiscarechristianinstitutedarasa">Open Facebook</a></div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="in">
+    <img src="img/logo-sm.png" alt="">
+    <div><b>HIS CARE CHRISTIAN INSTITUTE, DARASA, TANAUAN, BATANGAS, INC.</b><br>1165 Darasa, Tanauan City, Batangas · 0975 553 8150 · hiscaredarasa@gmail.com</div>
+    <div><a href="https://forms.gle/tZyZ7g7ZTECPtzYP8">Register here</a> · <a href="#home">Back to top</a><br>© <span id="yr"></span> HCCI · Live with Purpose. Stand Unshaken.</div>
+  </div>
+</footer>
+
+<script>
+{
+const P=n=>'₱'+n.toLocaleString('en-PH');
+const fees=[
+  {k:'Pre-School',t:'Pre-School (Nursery, Kinder 1, Kinder 2)',b:[['Registration fee',5000],['Tuition fee',9400],['Books',3500],['Miscellaneous',3800]],tot:21700,f15:18445,f10:19530,mo:2400},
+  {k:'Grades 1–3',t:'Elementary (Grades 1–3)',b:[['Registration fee',5000],['Tuition fee',12200],['Books (5 books)',5900],['Miscellaneous',4800]],tot:27900,f15:23715,f10:25110,mo:3175},
+  {k:'Grades 4–6',t:'Elementary (Grades 4–6)',b:[['Registration fee',5000],['Tuition fee',13200],['Books (5 books)',5900],['Miscellaneous',4800]],tot:28900,f15:24565,f10:26010,mo:3300},
+  {k:'Grade 7 with ESC',t:'Grade 7, ESC grantee',b:[['Registration fee',5000],['Tuition fee',15400],['Books (5 books)',5900],['Miscellaneous',4800],['Subtotal',31100],['ESC subsidy',-12000,1]],tot:19100,f15:16235,f10:17190,mo:2075,n:'Limited slots only for Grade 7.'},
+  {k:'Grades 8–10 with ESC',t:'Grades 8–10, ESC grantee',b:[['Registration fee',5000],['Tuition fee',15400],['Books (5 books)',5900],['Miscellaneous',4800],['Subtotal',31100],['ESC subsidy',-9000,1]],tot:22100,f15:18785,f10:19890,mo:2450},
+  {k:'Grades 8–10 old students',t:'Grades 8–10, old students without ESC',b:[['Registration fee',5000],['Tuition fee',15400],['Books (5 books)',5900],['Miscellaneous',4800],['Subtotal',31100],['School discount',-7000,1]],tot:24100,f15:20485,f10:21690,mo:2700},
+  {k:'G7 / transferees w/o ESC',t:'Grade 7 without ESC and Grades 8–10 transferees without ESC',b:[['Registration fee',5000],['Tuition fee',15400],['Books (5 books)',5900],['Miscellaneous',4800]],tot:31100,f15:26435,f10:27990,mo:3575},
+  {k:'Grades 11–12 non-voucher',t:'Senior High (Grades 11–12), non-voucher',b:[['Registration fee',6000],['Tuition fee',10750],['Miscellaneous',750],['Subtotal',17500],['School discount',-5500,1]],tot:12000,mo:1190,n:'Free for qualified learners via the DepEd-PEAC voucher.'}
+];
+const tabs=document.getElementById('tabs'),fT=document.getElementById('fT'),fB=document.getElementById('fBreak'),fP=document.getElementById('fPay'),fN=document.getElementById('fNote');
+tabs.innerHTML=fees.map((f,i)=>`<button class="tab" role="tab" id="tab${i}" aria-selected="${i==0}" data-i="${i}">${f.k}</button>`).join('');
+const show=i=>{const f=fees[i];
+  tabs.querySelectorAll('.tab').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.i==i)));
+  fT.textContent=f.t;
+  fB.innerHTML=f.b.map(([l,v,s])=>`<tr class="${s?'sub':''}"><td>${l}</td><td>${v<0?'less '+P(-v):P(v)}</td></tr>`).join('')+`<tr class="tot"><td>Total</td><td>${P(f.tot)}</td></tr>`;
+  let r=`<tr><td>Total amount of tuition fee</td><td>${P(f.tot)}</td></tr>`;
+  if(f.f15)r+=`<tr><td>Full payment, 15% off<br><small>Until January 29, 2027</small></td><td>${P(f.f15)}</td></tr><tr><td>Full payment, 10% off<br><small>February 1, 2027 to the first day of classes</small></td><td>${P(f.f10)}</td></tr>`;
+  r+=`<tr class="tot"><td>Installment<br><small>₱2,500 down payment (registration${f.f15?' and books':''} included), then monthly from July 2027 to February 2028</small></td><td>${P(f.mo)}/mo</td></tr>`;
+  fP.innerHTML=r;fN.textContent=f.n||'';};
+tabs.addEventListener('click',e=>{const b=e.target.closest('.tab');if(b)show(+b.dataset.i)});
+show(0);
+
+const track=document.getElementById('track');
+const go=d=>{const f=track.querySelector('figure');track.scrollBy({left:d*((f?f.getBoundingClientRect().width:400)+18),behavior:'smooth'})};
+document.getElementById('prev').addEventListener('click',()=>go(-1));
+document.getElementById('next').addEventListener('click',()=>go(1));
+track.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(1)}if(e.key==='ArrowLeft'){e.preventDefault();go(-1)}});
+
+const form=document.getElementById('form'),out=document.getElementById('out'),msg=document.getElementById('msg');
+const v=id=>document.getElementById(id).value.trim();
+form.addEventListener('submit',e=>{e.preventDefault();msg.textContent=`Good day, His Care Christian Institute!\nName: ${v('fName')}\nMobile: ${v('fPhone')||'-'}\nGrade level: ${v('fLevel')}\n${v('fMsg')}`;out.classList.add('on')});
+document.getElementById('copy').addEventListener('click',async e=>{try{await navigator.clipboard.writeText(msg.textContent);e.target.textContent='Copied'}catch(err){e.target.textContent='Select the text above to copy'}});
+const uT=document.getElementById('uTabs');
+uT.addEventListener('click',e=>{const b=e.target.closest('.tab2');if(!b)return;uT.querySelectorAll('.tab2').forEach(x=>x.setAttribute('aria-selected',String(x===b)));document.querySelectorAll('.ugal').forEach(g=>g.hidden=g.dataset.g!==b.dataset.u)});
+document.getElementById('yr').textContent=new Date().getFullYear();
+}
+</script>
+<button class="cb-open" id="cbOpen" aria-label="Open chat with His Care" aria-expanded="false"><span class="cb-dot"></span>May tanong? Chat with us</button>
+<section class="cb" id="cb" role="dialog" aria-label="His Care inquiry chat" hidden>
+  <header class="cb-h"><img src="img/logo-sm.png" alt=""><div><b>His Care Help Desk</b><small>Instant answers, any time</small></div><button id="cbClose" aria-label="Close chat">&#215;</button></header>
+  <div class="cb-log" id="cbLog" aria-live="polite"></div>
+  <div class="cb-q" id="cbQ"></div>
+  <form class="cb-f" id="cbF"><input id="cbIn" autocomplete="off" placeholder="Type your question / I-type ang tanong" aria-label="Your question"><button aria-label="Send">&#10148;</button></form>
+</section>
+<style>
+.cb-open{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:50;display:flex;align-items:center;gap:10px;min-height:52px;padding:0 20px;border-radius:999px;border:2px solid var(--gold);background:#7d0a0a;color:#fff;font:700 16px "Source Sans 3",sans-serif;cursor:pointer;box-shadow:0 8px 24px rgba(60,4,4,.35)}
+.cb-dot{width:10px;height:10px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 3px rgba(74,222,128,.3)}
+.cb{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:51;width:min(390px,calc(100vw - 32px));height:min(620px,calc(100svh - 32px));display:flex;flex-direction:column;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 18px 48px rgba(30,0,0,.35)}
+.cb[hidden]{display:none}
+.cb-h{display:flex;align-items:center;gap:10px;padding:12px 12px 12px 14px;background:#7d0a0a;color:#fff;border-bottom:2px solid var(--gold)}
+.cb-h img{width:34px;background:#fff;border-radius:4px;padding:2px}
+.cb-h div{flex:1}
+.cb-h b{display:block;font:400 18px Marcellus,serif}
+.cb-h small{font-size:13px;color:#f0dada}
+.cb-h button{width:44px;height:44px;border:0;background:transparent;color:#fff;font-size:28px;cursor:pointer;border-radius:6px}
+.cb-log{flex:1;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:10px;background:var(--tint)}
+.cb-m{max-width:88%;padding:10px 13px;border-radius:12px;font-size:15px;line-height:1.5;white-space:pre-line;overflow-wrap:anywhere}
+.cb-m.b{background:var(--card);border:1px solid var(--line);border-bottom-left-radius:4px;align-self:flex-start}
+.cb-m.u{background:#7d0a0a;color:#fff;border-bottom-right-radius:4px;align-self:flex-end}
+.cb-m a{color:var(--m);font-weight:700}
+.cb-q{display:flex;gap:6px;overflow-x:auto;padding:8px 10px;border-top:1px solid var(--line);background:var(--bg)}
+.cb-q button{flex:none;min-height:36px;padding:0 12px;border-radius:999px;border:1px solid var(--m);background:transparent;color:var(--m);font:600 14px "Source Sans 3",sans-serif;cursor:pointer}
+.cb-f{display:flex;gap:8px;padding:10px;border-top:1px solid var(--line);background:var(--bg)}
+.cb-f input{flex:1;font:16px "Source Sans 3",sans-serif;padding:11px 14px;border:1.5px solid var(--line);border-radius:999px;background:var(--bg);color:var(--ink)}
+.cb-f button{width:46px;height:46px;border-radius:50%;border:0;background:#7d0a0a;color:#fff;font-size:18px;cursor:pointer}
+@media(max-width:600px){.cb{right:0;bottom:0;width:100vw;height:100svh;border-radius:0}.cb-open span+*{}}
+@media print{.cb,.cb-open{display:none}}
+</style>
+<script>
+{
+const C={uni:'https://drive.google.com/drive/folders/16lfJMZ12XaZoHTw3jsiR2SGjYc92WC31?usp=sharing',reg:'https://forms.gle/tZyZ7g7ZTECPtzYP8',tel:'0975 553 8150',email:'hiscaredarasa@gmail.com',fb:'https://www.facebook.com/hiscarechristianinstitutedarasa',addr:'1165 Darasa, Tanauan City, Batangas',hours:'Monday to Friday, 6:30 AM to 3:00 PM'};
+const P=n=>'₱'+n.toLocaleString('en-PH');
+const L={
+ pre:{n:'Pre-School (Nursery, Kinder 1, Kinder 2)',tot:21700,f15:18445,f10:19530,mo:2400,br:'Registration ₱5,000 · Tuition ₱9,400 · Books ₱3,500 · Misc ₱3,800'},
+ g13:{n:'Elementary, Grades 1 to 3',tot:27900,f15:23715,f10:25110,mo:3175,br:'Registration ₱5,000 · Tuition ₱12,200 · Books ₱5,900 · Misc ₱4,800'},
+ g46:{n:'Elementary, Grades 4 to 6',tot:28900,f15:24565,f10:26010,mo:3300,br:'Registration ₱5,000 · Tuition ₱13,200 · Books ₱5,900 · Misc ₱4,800'},
+ g7:{n:'Grade 7',x:'Grade 7 ESC grantee: '+P(19100)+' total (₱31,100 less ₱12,000 ESC subsidy). Full payment: '+P(16235)+' (15% off until Jan 29, 2027) or '+P(17190)+' (10% off from Feb 1, 2027). Installment: ₱2,500 down, then ₱2,075/month from July 2027 to February 2028. Limited slots only!\n\nGrade 7 without ESC: '+P(31100)+' total. Full payment: '+P(26435)+' or '+P(27990)+'. Installment: ₱2,500 down, then ₱3,575/month.'},
+ g810:{n:'Grades 8 to 10',x:'With ESC: '+P(22100)+' (₱31,100 less ₱9,000 ESC). Full payment '+P(18785)+' or '+P(19890)+'. Installment ₱2,450/month.\n\nOld students without ESC: '+P(24100)+' (less ₱7,000 school discount). Full payment '+P(20485)+' or '+P(21690)+'. Installment ₱2,700/month.\n\nTransferees without ESC: '+P(31100)+'. Full payment '+P(26435)+' or '+P(27990)+'. Installment ₱3,575/month.\n\nInstallments start with ₱2,500 down payment, then monthly from July 2027 to February 2028.'},
+ shs:{n:'Senior High (Grades 11 and 12)',x:'Grades 11 and 12 are FREE via the DepEd-PEAC voucher for: public school graduates with SHS voucher (S.Y. 2026–2027), ALS graduates, and learners with an OVAP certificate.\n\nNon-voucher: '+P(12000)+' total (₱17,500 less ₱5,500 school discount). Installment: ₱2,500 down (registration included), then ₱1,190/month from July 2027 to February 2028.\n\nOur SHS offers the Academic Track (Gov. Permit No. SHS-009, s. 2024).'}
+};
+const lv=k=>{const f=L[k];if(f.x)return f.n+', S.Y. 2027–2028\n\n'+f.x;return f.n+', S.Y. 2027–2028\nTotal: '+P(f.tot)+'\n'+f.br+'\n\nFull payment: '+P(f.f15)+' (15% off until January 29, 2027) or '+P(f.f10)+' (10% off from February 1, 2027 to the first day of classes).\nInstallment: ₱2,500 down payment (registration and books included), then '+P(f.mo)+'/month from July 2027 to February 2028.'};
+const more='\n\nPara sa iba pang tanong, tumawag sa '+C.tel+' o mag-message sa aming Facebook page.';
+const T=[
+ {k:/\b(hi|hello|hey|good (morning|afternoon|evening|day)|magandang|kumusta|musta)\b/,a:()=>'Hello po! Ako ang His Care Help Desk. Pwede kayong magtanong tungkol sa school fees, requirements, enrolment, discounts, Senior High voucher, address at office hours.'},
+ {k:/(salamat|thank|ty\b|thanks)/,a:()=>'Walang anuman po! God bless. Kung may iba pa kayong tanong, nandito lang ako.'},
+ {k:/(requirement|require|kailangan|dalhin|documents?|papers?|psa|birth cert|form ?13[78]|card)/,a:()=>'Requirements for new and transferee students:\n• PSA Birth Certificate (photocopy)\n• Report card (Form 138)\n• Form 137 (school to school)\n• ESC Certificate, if ESC grantee\n\nDalhin po ito sa registrar, '+C.hours+'.'},
+ {k:/(voucher|libre|free|peac|ovap|\bals\b)/,a:()=>lv('shs')},
+ {k:/(sibling|kapatid|magkapatid|siblings)/,a:()=>'Sibling discount:\n• 2 siblings: less ₱1,000 on the 2nd child\n• 3 siblings: less ₱1,000 on the 2nd, ₱500 on the 3rd\n• 4 siblings: less ₱1,000 on the 2nd, ₱500 on the 3rd and ₱500 on the 4th'},
+ {k:/(discount|diskwento|bawas|early bird|full payment|fully paid|cash)/,a:()=>'Discounts (Pre-school to Junior High):\n• Less 15% if fully paid until January 29, 2027\n• Less 10% if fully paid from February 1, 2027 until the first day of classes\n• Sibling discount: less ₱1,000 on the 2nd child, ₱500 on the 3rd and 4th\n\nSabihin lang po ang grade level para makita ang eksaktong halaga.'},
+ {k:/(install|hulugan|hulog|monthly|buwan|down ?payment|dp\b|payment scheme|paano magbayad|how to pay)/,a:()=>'Installment plan: ₱2,500 down payment (registration and books included), then monthly from July 2027 to February 2028.\n• Pre-School: ₱2,400/month\n• Grades 1–3: ₱3,175/month\n• Grades 4–6: ₱3,300/month\n• Grade 7 ESC: ₱2,075 · Grade 7 non-ESC: ₱3,575\n• Grades 8–10 ESC: ₱2,450 · old students non-ESC: ₱2,700 · transferees non-ESC: ₱3,575\n• SHS non-voucher: ₱1,190/month'},
+ {k:/\besc\b/,a:()=>'ESC grant: incoming Grade 7 ESC grantees get ₱12,000 subsidy starting S.Y. 2027–2028, so Grade 7 with ESC is only '+P(19100)+'. Grades 8 to 10 ESC grantees get ₱9,000 ('+P(22100)+' total). Limited slots for Grade 7!'},
+ {k:/(summer)/,a:()=>'Summer Class 2027: May 3 to 28, 2027. Open for Preschool and Elementary learners. ₱2,000 only.'},
+ {k:/(saan|where|address|location|lugar|map|direksyon|located)/,a:()=>'Nasa '+C.addr+' po kami.\nGoogle Maps: https://www.google.com/maps/search/?api=1&query=1165+Darasa+Tanauan+City+Batangas'},
+ {k:/(contact|number|numero|phone|tawag|call|text|email|facebook|fb|messenger)/,a:()=>'Contact us:\n• Mobile: '+C.tel+'\n• Email: '+C.email+'\n• Facebook: '+C.fb+'\n• Office: '+C.hours},
+ {k:/(hours|oras|open|bukas|schedule|anong oras|office|sarado|closed|saturday|sabado|sunday|linggo)/,a:()=>'Office hours: '+C.hours+'. Sarado po tuwing Sabado at Linggo.'},
+ {k:/(uniform|uni\b|unipormi|uniporme|damit|isusuot|susuotin|\bpe\b|type a|type b|tela|patahi)/,a:()=>'School uniform schedule:\n• Monday to Wednesday: Type A (3 days). Tela po ang binibili sa office; kayo po ang magpapatahi sa labas.\n• Thursday: Type B (1 day), maroon at white na polo shirt, maong pants ang pang-ibaba\n• Friday: PE uniform (1 day)\n\nNote: Ready-made po ang PE uniform at Type B. Hintayin ang final announcement tungkol dito.\nMakikita ang itsura ng bawat uniform sa School uniform section ng website. More photos: '+C.uni},
+ {k:/(register online|registration|registr|form|link|sign ?up|magpalista|palista)/,a:()=>'📝 REGISTER HERE: '+C.reg+'\n\nPagkatapos mag-register, dalhin ang requirements sa school office ('+C.hours+').'},
+ {k:/(enrol|enroll|mag-?enroll|paano|how|register|apply|admission|slot)/,a:()=>'Paano mag-enroll para sa S.Y. 2027–2028:\n1. Mag-register online: '+C.reg+'\n2. Dalhin sa school office ('+C.hours+') ang requirements: PSA Birth Certificate (photocopy), Form 138, Form 137, at ESC Certificate kung ESC grantee.\n3. Pumili ng bayad: full payment (may discount) o ₱2,500 down payment at monthly installment.\n\nLimited slots lang po, lalo na sa Grade 7!'},
+ {k:/(deped|recogni|permit|accredit|legit|e-?gastpe)/,a:()=>'His Care Christian Institute, Darasa is DepEd-recognized:\n• Pre-Elem: Gov. Recognition K-008, S. 2012\n• Elementary: Gov. Recognition No. E-037, S. 2023\n• Secondary: Gov. Recognition (R-IVA) No. S-123, S. 2017\n• SHS: Gov. Permit No. SHS-009, s. 2024\n\nE-GASTPE compliance monitoring (DepEd Tanauan City): 4/4 Fully Compliant.'},
+ {k:/(founder|history|kasaysayan|owner|sino|since|itinatag|principal)/,a:()=>'His Care Christian Institute was founded in 2006 by Ma’am Leila D. Paragoso and Sir Clemente T. Paragoso, starting with a Preschool class of 30 students. Panoorin din ang Principal’s School Update sa website.'},
+ {k:/(offer|program|level|grade levels|anong grade|track|strand|curriculum)/,a:()=>'Program offerings:\n• Pre-School: Nursery, Kinder 1, Kinder 2\n• Elementary: Grades 1 to 6\n• Junior High: Grades 7 to 10\n• Senior High: Grades 11 and 12, Academic Track\n\nLahat ay sumusunod sa DepEd K to 12 Curriculum, with Christian values.'}
+];
+const level=t=>{
+ if(/(nursery|kinder|prep|pre-?school|preschool|k1|k2)/.test(t))return 'pre';
+ if(/(senior high|shs|grade ?1[12]\b|g1[12]\b|grade (eleven|twelve))/.test(t))return 'shs';
+ const m=t.match(/\b(?:grade|gr\.?|g)\s?(\d{1,2})\b/);
+ if(m){const g=+m[1];if(g>=1&&g<=3)return 'g13';if(g<=6&&g>=4)return 'g46';if(g==7)return 'g7';if(g>=8&&g<=10)return 'g810';if(g==11||g==12)return 'shs'}
+ if(/(junior high|jhs)/.test(t))return 'g810';
+ if(/(elementary|elem)/.test(t))return 'g13';
+ return null};
+const answer=q=>{
+ const t=q.toLowerCase();
+ const money=/(fee|tuition|magkano|how much|price|presyo|bayad|matrikula|cost|halaga)/.test(t);
+ const l=level(t);
+ if(l&&(money||!T.some(x=>x.k.test(t))))return lv(l)+(l=='g13'&&/elem/.test(t)&&!/\d/.test(t)?'\n\nFor Grades 4–6: '+P(28900)+' total.':'');
+ for(const x of T)if(x.k.test(t))return x.a();
+ if(money)return 'School fees, S.Y. 2027–2028 (total per year):\n• Pre-School: '+P(21700)+'\n• Grades 1–3: '+P(27900)+'\n• Grades 4–6: '+P(28900)+'\n• Grade 7 ESC: '+P(19100)+' · non-ESC: '+P(31100)+'\n• Grades 8–10 ESC: '+P(22100)+' · old students: '+P(24100)+' · transferees: '+P(31100)+'\n• Grades 11–12: FREE with voucher · non-voucher: '+P(12000)+'\n\nMay 15% o 10% discount sa full payment. Sabihin ang grade level para sa detalye.';
+ return 'Pasensya na po, hindi ko pa alam ang sagot diyan. Subukan ang mga button sa ibaba, o direktang makipag-ugnayan sa amin:\n• Mobile: '+C.tel+'\n• Facebook: '+C.fb+'\n• Office: '+C.hours};
+const chips=['📝 Register online','School fees','Requirements','Uniform','Paano mag-enroll?','Discounts','Installment','Free Senior High','Grade 7 ESC','Saan kayo?','Office hours','Contact'];
+const log=document.getElementById('cbLog'),box=document.getElementById('cb'),openB=document.getElementById('cbOpen'),inp=document.getElementById('cbIn');
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const linkify=s=>esc(s).replace(/https:\/\/[^\s]+/g,u=>`<a href="${u}">${u.includes('maps')?'Open map':u.replace('https://www.','')}</a>`);
+const add=(txt,who)=>{const d=document.createElement('div');d.className='cb-m '+who;if(who=='b')d.innerHTML=linkify(txt);else d.textContent=txt;log.appendChild(d);log.scrollTop=log.scrollHeight};
+const ask=q=>{q=q.trim();if(!q)return;add(q,'u');setTimeout(()=>add(answer(q),'b'),250)};
+document.getElementById('cbQ').innerHTML=chips.map(c=>`<button type="button">${esc(c)}</button>`).join('');
+document.getElementById('cbQ').addEventListener('click',e=>{const b=e.target.closest('button');if(b)ask(b.textContent)});
+document.getElementById('cbF').addEventListener('submit',e=>{e.preventDefault();ask(inp.value);inp.value=''});
+let started=false;
+const open=()=>{box.hidden=false;openB.hidden=true;openB.setAttribute('aria-expanded','true');if(!started){started=true;add('Magandang araw po! Welcome to HIS CARE CHRISTIAN INSTITUTE, DARASA. Ano po ang gusto ninyong malaman? Pwede kayong mag-type sa English o Filipino, o pumili sa mga button sa ibaba.','b')}setTimeout(()=>inp.focus(),50)};
+const close=()=>{box.hidden=true;openB.hidden=false;openB.setAttribute('aria-expanded','false');openB.focus()};
+openB.addEventListener('click',open);
+document.getElementById('cbClose').addEventListener('click',close);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!box.hidden)close()});
+document.querySelectorAll('a[href="#contact"]').forEach(a=>{});
+window.__hcAnswer=answer;
+}
+</script>
+
+</body>
+</html>
